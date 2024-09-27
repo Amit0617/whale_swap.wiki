@@ -13,3 +13,7 @@ Constant Product AMMs inherently cause issues when large trades are executed. Th
    **3.  Market Distortion**: The presence of large trades in the mempool often signals to the market that an "informed" trader is making the move, causing others to adjust their positions accordingly, distorting the supply-demand balance of the token and introducing bias.
 
    **4.  Gas Inefficiency**: Executing a series of smaller trades manually or via scripts results in significant gas fees, especially in the Web3 ecosystem where each transaction carries a high cost.
+
+## Centralized Solutions in Web2
+
+In traditional financial markets (Web2), large institutional buyers can rely on brokers to split large orders into smaller, manageable chunks, thereby minimizing price impacts and ensuring efficient execution over time. This infrastructure does not exist in decentralized finance (DeFi), forcing users to rely on their own tools and incur inefficiencies.
