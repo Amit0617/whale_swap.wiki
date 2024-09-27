@@ -1,1 +1,3 @@
 
+## Introduction
+Decentralized exchanges (DEXs) today rely heavily on constant product (CP) formulas for Automated Market Makers (AMMs). While effective for smaller trades, this model penalizes large transactions by inducing significant slippage and exposing users to miner extractable value (MEV) attacks (e.g., sandwiching). It also distorts the token’s market by creating sudden shortage of desired token as large trades are perceived as informed trades. WhaleSwap addresses these pain points by making use of a [Time weighted AMM (TWAMM)](https://www.paradigm.xyz/2021/07/twamm) that allows large trades to be filled over a prolonged duration, reducing slippage and offering competitive prices.
