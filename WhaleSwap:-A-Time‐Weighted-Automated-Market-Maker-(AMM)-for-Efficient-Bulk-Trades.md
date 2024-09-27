@@ -27,3 +27,17 @@ WhaleSwap is a Time-Weighted AMM that solves these inefficiencies by distributin
 **2. Arbitrage Opportunities**: As the embedded AMM gradually shifts prices towards a particular axis (due to the large trade), arbitrageurs can take advantage of price discrepancies between WhaleSwap and other exchanges. For instance, if the price of XFI is rising due to a large trade, arbitrageurs can buy XFI from external exchanges and sell on WhaleSwap, helping correct the price and reduce slippage for the original buyer.
 
 **3.  Gas Efficiency**: By automating the execution of a large order as a sequence of smaller virtual transactions, WhaleSwap avoids the need for users to place multiple trades manually, significantly reducing gas fees.
+
+## How WhaleSwap Achieves It?
+
+**1. Order Placement:** A user places a large buy or sell order on WhaleSwap (e.g., 5 million USD worth of XFI tokens).
+
+**2. Time-Weighted Execution:** WhaleSwap breaks down the large order into multiple smaller virtual trades executed over a specified duration. This gradual execution reduces the immediate impact on token prices, preventing high slippage.
+
+**3. Price Adjustment:** The embedded CP AMM adjusts prices in real time as the small trades occur. However, the adjustment is gradual, minimizing the price shift seen in standard CP AMMs.
+
+**4. Arbitrage Participation:** Arbitrageurs can spot the slow upward price movement on WhaleSwap and take advantage of the arbitrage by buying the token on centralized exchanges (or other DEXs) and selling on WhaleSwap, profiting from the discrepancy while also aiding in price correction.
+
+**5. Fair Market Pricing:** As arbitrageurs continuously correct the price, the original large trader benefits from the market stabilizing around a fair price without incurring heavy slippage or distortions.
+
+**6. Cost Efficiency:** Instead of manually placing a series of small trades, the WhaleSwap system automates the process, greatly reducing the gas fees that would otherwise be required for multiple transactions.
